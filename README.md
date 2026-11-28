@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_instance_2-stage_maskrcnn)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Instance_2-Stage_MaskRCNN
 
 **Mask R-CNN - instance segmentation (2-Stage) - training and test evaluation**
